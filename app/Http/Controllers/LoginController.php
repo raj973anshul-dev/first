@@ -34,6 +34,7 @@ class LoginController extends Controller
 
     public function logout(Request $request)
     {
+        dd('ll');
         Auth::logout();                         
         $request->session()->invalidate();       
         $request->session()->regenerateToken(); 
